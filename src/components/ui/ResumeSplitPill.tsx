@@ -10,7 +10,7 @@ type Props = { className?: string }
  * URLs, one clearly-labeled control each.
  */
 export default function ResumeSplitPill({ className = '' }: Props) {
-  const downloadName = 'Gangaraju_Thammannagari_Resume.pdf'
+  const downloadName = 'Gangaraju_Resume_1.pdf'
   const half =
     'inline-flex flex-1 items-center justify-center gap-2 whitespace-nowrap px-5 py-3.5 font-display text-[15px] font-semibold tracking-wide transition-colors duration-300 focus-visible:bg-white/10'
 

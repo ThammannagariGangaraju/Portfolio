@@ -37,8 +37,9 @@ export const profile = {
   firstName: 'Gangaraju',
   lastName: 'Thammannagari',
   name: 'Gangaraju Thammannagari',
-  title: 'Aspiring Software Developer',
+  title: 'Frontend and AI Solutions Developer',
   email: 'gangarajuthammannagari38@gmail.com',
+  phone: '9014790526',
   github: 'https://github.com/ThammannagariGangaraju',
   linkedin: 'https://www.linkedin.com/in/thammannagari-gangaraju-a351222b0/',
   leetcode: 'https://leetcode.com/u/w3J6HXasqc/',
@@ -46,14 +47,14 @@ export const profile = {
   university: 'Mohan Babu University, Tirupati',
   cgpa: 9.2,
   graduationYear: '2027',
-  /** Resume served from /public/Resume_1.1.pdf */
-  resume: '/Resume_1.1.pdf',
+  /** Resume served from /public/Gangaraju_Resume_1.pdf */
+  resume: '/Gangaraju_Resume_1.pdf',
   /** User-provided portrait — optimized WebP from /public/img.png (original file kept) */
   photo: '/img.webp',
 }
 
 export const heroIntro =
-  "Computer Science and Engineering student at Mohan Babu University with a 9.2/10 CGPA and hands-on experience building web applications and AI-based projects. I write Java, Python, SQL, and React — and I sharpen my problem-solving every day."
+  'Frontend and AI Solutions Developer experienced in delivering 5+ websites and developing AI-powered applications. Skilled in React, JavaScript, REST API integration, backend connectivity, and automated workflows. Experienced in integrating LLM-based services and building intelligent application features, with hands-on exposure to end-to-end development, freelance projects, and collaborative software development.'
 
 export const languages = ['English — Professional', 'Telugu — Native', 'Hindi — Conversational']
 
@@ -130,12 +131,12 @@ export const skillGroups: SkillGroup[] = [
   {
     title: 'Languages',
     icon: Code2,
-    skills: ['Java', 'Python', 'C'],
+    skills: ['Java', 'Python', 'SQL'],
   },
   {
     title: 'Frontend',
     icon: MonitorSmartphone,
-    skills: ['HTML', 'CSS', 'JavaScript'],
+    skills: ['HTML', 'CSS', 'JavaScript', 'React.js', 'Node.js'],
   },
   {
     title: 'Backend & DB',
@@ -145,22 +146,31 @@ export const skillGroups: SkillGroup[] = [
   {
     title: 'Tools & Others',
     icon: Cpu,
-    skills: ['Git', 'GitHub', 'YOLO', 'Machine Learning'],
+    skills: ['Git', 'GitHub', 'VS Code', 'YOLO', 'Machine Learning', 'LLM Integration', 'Prompt Engineering', 'AI Tools', 'Workflow Automation', 'NumPy', 'Pandas', 'Scikit-learn'],
   },
 ]
 
 export const marqueeTechnologies = [
   'Java',
   'Python',
-  'C',
-  'JavaScript',
+  'SQL',
   'HTML',
   'CSS',
-  'SQL',
-  'Git',
-  'GitHub',
+  'JavaScript',
+  'React.js',
+  'Node.js',
+  'NumPy',
+  'Pandas',
+  'Scikit-learn',
   'YOLO',
   'Machine Learning',
+  'LLM Integration',
+  'Prompt Engineering',
+  'AI Tools',
+  'Workflow Automation',
+  'Git',
+  'GitHub',
+  'VS Code',
 ]
 
 /* ------------------------------------------------------------------ */
@@ -190,8 +200,10 @@ export const projects: Project[] = [
     title: 'Hack2Care',
     tagline: 'AI-Powered First-Aid Web App',
     bullets: [
-      'Guided condition assessment, emergency logging, and nearby hospital discovery to help users find relevant information fast.',
-      'React/TypeScript interface with a Node.js/Express backend, powered by Google Gemini, interactive maps, and OpenStreetMap data.',
+      'Developed an AI-powered first-aid platform providing guided condition assessment and emergency support information through an interactive web interface.',
+      'Integrated Google Gemini to enable AI-assisted user interactions and condition assessment workflows.',
+      'Implemented emergency logging and nearby hospital discovery using interactive maps and OpenStreetMap data.',
+      'Connected the React/TypeScript frontend with Node.js and Express backend services to deliver integrated application functionality.',
     ],
     tags: ['React', 'TypeScript', 'Node.js', 'Express', 'Google Gemini', 'OpenStreetMap'],
     github: 'https://github.com/ThammannagariGangaraju/Hack2Care',
@@ -206,8 +218,9 @@ export const projects: Project[] = [
     title: 'Bolt & Nut Detector',
     tagline: 'YOLO-Based Object Detection',
     bullets: [
-      'Identifies and counts bolts and nuts in images using a YOLO object-detection model.',
-      'Python FastAPI backend with a clean web interface for fast, practical inspection.',
+      'Built a computer vision application using YOLO to detect, identify, and count bolts and nuts from input images.',
+      'Developed a Python FastAPI backend to integrate the object detection model and handle image-processing requests.',
+      'Created a web interface to enable image submission and access object detection results through an interactive application.',
     ],
     tags: ['YOLO', 'Python', 'FastAPI', 'Computer Vision', 'Machine Learning'],
     github: 'https://github.com/ThammannagariGangaraju/nuts-and-bolts-detector',
@@ -222,8 +235,8 @@ export const projects: Project[] = [
     title: 'Weather Prediction',
     tagline: 'Responsive Weather Website',
     bullets: [
-      'A responsive weather interface built with HTML, CSS, and JavaScript.',
-      'Focused on clear data presentation and ease of use for every visitor.',
+      'Developed a responsive weather website with interactive functionality and structured weather information presentation.',
+      'Implemented user-friendly layouts and responsive components for a consistent cross-device experience.',
     ],
     tags: ['HTML', 'CSS', 'JavaScript', 'Responsive Design'],
     github: 'https://github.com/ThammannagariGangaraju/weather-prediction-',
@@ -313,8 +326,8 @@ export const achievements: Achievement[] = [
   { rank: 'Top 10', rankValue: 10, event: 'Tech24 Hackathon — GDG',
     detail: 'Finished among the top 10 teams at the Tech24 hackathon organized by GDG.',
     icon: Trophy },
-  { rank: 'Top 100', rankValue: 100, event: 'INCEPTRIX Hackathon 2.0',
-    detail: 'Placed among the top 100 entries at INCEPTRIX Hackathon 2.0.',
+  { rank: 'Participated', event: '5+ Hackathons and Technical Events',
+    detail: 'Participated in 5+ hackathons and technical events.',
     icon: Award },
 ]
 

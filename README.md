@@ -96,4 +96,8 @@ The portfolio is deployed on **Vercel**.
 
 <p align="center">
   © 2026 Gangaraju Thammannagari. All rights reserved.
+<<<<<<< HEAD
 </p>
+=======
+</p>
+>>>>>>> 97c08fd (Update portfolio and fix resume links)

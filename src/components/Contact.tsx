@@ -67,7 +67,7 @@ export default function Contact() {
         <Reveal delay={0.2}>
           <p className="mx-auto mt-7 max-w-xl text-lg leading-relaxed text-zinc-400">
             Open to software internships and opportunities — contributing through clear communication,
-            continuous learning, and reliable implementation. My inbox is always open.
+            continuous learning, and reliable implementation. My inbox is always open. {profile.phone && <span className="font-mono text-zinc-300">• {profile.phone}</span>}
           </p>
         </Reveal>
 
@@ -118,11 +118,11 @@ export default function Contact() {
           <p className="mt-5 font-mono text-sm text-zinc-400">
             <a
               href={profile.resume}
-              download="Gangaraju_Thammannagari_Resume.pdf"
+              download="Gangaraju_Resume_1.pdf"
               className="inline-flex items-center gap-1.5 transition-colors hover:text-zinc-300"
             >
               <Download className="size-3" aria-hidden />
-              Resume_1.1.pdf
+              Gangaraju_Resume_1.pdf
             </a>
           </p>
         </Reveal>
